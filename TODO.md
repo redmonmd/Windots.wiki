@@ -4,7 +4,7 @@
 
 - [ ] remove any unused software
   - [ ] rm starship AWS support
-  - [ ] rm fastfetch
+  - --[ ] rm fastfetch--
   - [x] rm AltSnap
 - [ ] QoLI (Qaulity of Life Improvements)
   - [ ] neovim
