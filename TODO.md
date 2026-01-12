@@ -5,14 +5,14 @@
 - [ ] remove any unused software
   - [ ] rm starship AWS support
   - [ ] rm fastfetch
-  - [ ] rm AltSnap
+  - [x] rm AltSnap
 - [ ] QoLI (Qaulity of Life Improvements)
   - [ ] neovim
   - [ ] Treesitter rework
   - [ ] Obsidian rework
   - [ ] General Windows 11
-  - [ ] Add Komorebi
-  - [ ] Add YASB
+  - [x] Add Komorebi
+  - [x] Add YASB
   - [ ] Configure Task bar
 
   <br>
